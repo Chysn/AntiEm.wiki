@@ -6,19 +6,17 @@ Sharp EL-5500, EL-5500II, PC-1401, PC-1402
 
 ## Basic Usage
 
-Send commands via the PC's printer interface.
+Anti Em's interface to the Sharp Pocket Computer is a printer emulator, so commands are issued to Anti Em as though they were being printed. There are two ways to do this:
 
-There are two ways to do this:
-      
 * Direct:  Enable printing with _Shift-Enter_ and run commands in RUN mode. If the command contains any non-numeric characters, it must be enclosed in quotation marks.
 * Program: Send commands with either _LPRINT_ or by using _PRINT = LPRINT_ in a program
     
 To change Anti Em's mode, print a string to Anti Em containing @ and the mode name. The Anti Em modes are:
 
-* @EM (printer emulator)
-* @CV (send 0-5V control voltage and gate (high/low)
-* @MIDI (send MIDI commands)
-* @HELP (write this help screen and return to @EM)
+* **@EM** _(printer emulator)_
+* **@CV** _(send 0-5V control voltage and gate (high/low)_
+* **@MIDI** _(send MIDI commands)_
+* **@HELP** _(return to @EM mode, and write a help screen to the terminal)_
 
 ## @EM Usage
 
