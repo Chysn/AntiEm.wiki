@@ -50,7 +50,7 @@ Set gate length in ms for the *S* command. Defaults to 10ms on power-up
 
 ### S{0.00-5.00V}
 
-Emits the specified voltage _and_ sets the gate high for the length specifed by the **L** command
+Synchronized output. Emits the specified voltage _and_ sets the gate high for the length specifed by the **L** command
     
 ## @MIDI Usage
 
